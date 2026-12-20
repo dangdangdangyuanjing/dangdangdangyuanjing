@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>Antigravity Web 汉化</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #18181b;
+      --muted: #71717a;
+      --border: #e4e4e7;
+      --card: #f4f4f5;
+      --accent: #2563eb;
+      --accent-fg: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #18181b;
+        --fg: #f4f4f5;
+        --muted: #a1a1aa;
+        --border: #27272a;
+        --card: #27272a;
+        --accent: #3b82f6;
+        --accent-fg: #ffffff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 14px;
+      width: 280px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      font-size: 13px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .title {
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .badge {
+      font-size: 11px;
+      padding: 2px 6px;
+      border-radius: 999px;
+      background: var(--card);
+      color: var(--muted);
+    }
+    .section-label {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .btn-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    button {
+      padding: 7px 6px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--fg);
+      font-size: 12px;
+      cursor: pointer;
+      transition: all 0.12s ease;
+    }
+    button:hover {
+      background: var(--card);
+    }
+    button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-fg);
+      font-weight: 600;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+    .hint {
+      margin-top: 10px;
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <span class="title">Antigravity 网页汉化</span>
+    <span class="badge" id="ver">v2.41.3_002</span>
+  </div>
+  <div class="section-label">界面语言（点击即 0 秒热切，免刷新）</div>
+  <div class="btn-group">
+    <button data-locale="zh-CN" class="active">简体中文</button>
+    <button data-locale="zh-TW">繁體中文</button>
+    <button data-locale="en">English</button>
+  </div>
+  <div class="row">
+    <span>保留 "Antigravity" 英文品牌名</span>
+    <input type="checkbox" id="keepBrand" checked />
+  </div>
+  <div class="hint" id="status">已开启代码编辑器、终端与 AI 对话正文保护。</div>
+  <script src="popup.js"></script>
+</body>
+</html>

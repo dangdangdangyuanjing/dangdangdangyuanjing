@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Antigravity Web 中文汉化 (简/繁/英秒切)",
+  "short_name": "Antigravity CN",
+  "version": "2.41.3002",
+  "description": "专为 Google Antigravity 网页版工作台打造的零侵入中文汉化扩展：支持简/繁/英 0 秒免刷新切换，严格保护代码块、终端与对话正文。",
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_title": "Antigravity 网页版中文汉化设置",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://antigravity.google.com/*",
+        "https://*.antigravity.google.com/*",
+        "https://antigravity.google/*",
+        "https://*.antigravity.google/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}
